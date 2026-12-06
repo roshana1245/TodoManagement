@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: todomanager
+  h2:
+    console:
+      enabled: true
+  datasource:
+    username: sa
+    password:
+    url: jdbc:h2:./appdb
+  jpa:
+      hibernate:
+        ddl-auto: create
+        show-sql: true
+server:
+  port: 8090
+
